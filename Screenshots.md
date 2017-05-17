@@ -1,2 +1,2 @@
-Welcome to the shape-deform wiki!
+[[images/multiviewmode.gif]]
 
